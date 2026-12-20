@@ -299,8 +299,9 @@ def build_report_html(analysis: dict[str, Any], figures_dir: Path) -> str:
         <tbody>{ans_tr}</tbody>
       </table>
       <div class="verdict-box">
-        <div class="verdict-title">Reproducibility &amp; Verification Notes</div>
-        <p style="margin-bottom:0;font-size:8.4pt;">Running <span class="mono">python scripts/run_analysis.py --config configs/kirana10.yaml</span> reproduces every A1–A10 answer directly from the six unmodified Hack4Hack CSVs with zero hardcoded values. All invariant tests (<span class="mono">pytest</span>: 5/5 passed) verify duplicate removal, exact zero-residual waterfall reconciliation (residual &lt; 10<sup>−13</sup>), and three-method exact bijection on A7 (4 riders ↔ 126 accounts ↔ 9 devices).</p>
+        <div class="verdict-title">Reproducibility, Verification &amp; Live Bonus Dashboard</div>
+        <p style="margin-bottom:4pt;font-size:8.4pt;"><strong>Interactive Dashboard URL:</strong> <span class="mono">https://kirana10-board-dashboard.onrender.com</span></p>
+        <p style="margin-bottom:0;font-size:8.4pt;">Running <span class="mono">python scripts/run_analysis.py --config configs/kirana10.yaml</span> reproduces every A1–A10 answer directly from the six unmodified Hack4Hack CSVs with zero hardcoded values. All invariant tests (<span class="mono">pytest</span>: 6/6 passed) verify duplicate removal, exact zero-residual waterfall reconciliation (residual &lt; 10<sup>−13</sup>), three-method exact bijection on A7 (4 riders ↔ 126 accounts ↔ 9 devices), and disjoint 90-day sizing.</p>
       </div>
       {_render_page_footer("Page 1 · Answer Sheet (excluded from 12-page Board Report limit)")}
     </section>

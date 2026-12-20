@@ -2,6 +2,9 @@
 
 Reproducible Python analytics pipeline, audited Part A solver (`A1–A10`), zero-residual September→November margin bridge, A4 Board Report PDF (`Team_Sharingan_Round1.pdf`), and interactive React dashboard (`shadcn/ui` + Magic UI + Aceternity UI) for **Hack4Hack Analytics Challenge 2026 (Round 1: The Kirana10 Case)**.
 
+- **Live Interactive Dashboard (Bonus):** https://kirana10-board-dashboard.onrender.com
+- **Submission PDF:** [outputs/submissions/Team_Sharingan_Round1.pdf](outputs/submissions/Team_Sharingan_Round1.pdf)
+
 ## Verified Part A Answers (`A1–A10`)
 
 | Q | Metric | Verified Answer |

@@ -17,13 +17,15 @@
 - **Known/hinted risks from handover notes:** UTC vs IST boundary shift, retry duplicates, `QA` accounts & `S000` lab store, POS currency/unit migration (paise vs rupees), `app_sessions_daily` conversion confounding, unrecorded hidden anomalies ("some that are not in the notes").
 
 ## Current status
-- **Current stage:** Cycle 1 complete (Workspace organized + Loop A/B Research + Comprehensive Raw & Deep Forensic EDA); ready for user confirmation/answers to proceed into Cycle 2 (formal Cleaner, Part A Exact Solver, Margin Bridge & Hidden-Pattern Causal Checks).
+- **Current stage:** Round 1 Deliverables Complete & Verified (Part A 10/10 independently audited PASS, Part B 9-page A4 Board Report + Answer Sheet + Appendix rendered as `Team_Sharingan_Round1.pdf`, interactive React dashboard built & visually verified, public GitHub repo pushed at commit `e21175a`).
 - **Confirmed completed work:**
-  - Full 10-page PDF extracted into `competition/problem.md` and `competition/rules.md`; workspace organized cleanly in `C:\Users\Pavan\Downloads\Analyics Challenge`.
-  - Loop A/B literature & methodology synthesis written to `docs/research-brief.md` (alphaXiv + industry FP&A).
-  - Config-driven Python EDA package (`src/kirana10/config.py`, `eda_profiler.py`, `deep_eda.py`, `scripts/run_eda.py`, `run_deep_eda.py`, `tests/test_config.py`) built and verified (`audit_python_quality.py --strict`: 0 errors, 0 warnings; `pytest`: 1 passed).
-  - Verified raw & deep EDA outputs persisted to `experiments/eda_raw_audit.json`, `experiments/eda_deep_probes.json`, and `docs/eda-report.md`.
-- **Pending work:** User answers to clarifying questions (team name/code, report layout, dashboard target), Cycle 2 formal Part A solver + pytest invariant suite + influencer halo/device abuse causal checks, Cycle 3 Part B Board Report + charts + PDF + interactive dashboard + independent `ml-quality-check` audit.
+  - Verified reusable Python pipeline (`src/kirana10/*`, `scripts/*`, `tests/*`): `6/6 pytest` passed; `audit_python_quality.py --strict` passed on core package (`src/` + `tests/`).
+  - Independent `ml-quality-check` peer review completed (all 10 Part A answers exact PASS; all P0/P1/P2 Part B sizing & causal remediations applied and re-verified).
+  - 7 editorial 300-DPI PNG figures + 11-page A4 portrait PDF (`outputs/submissions/Team_Sharingan_Round1.pdf`) rendered and visually inspected page-by-page.
+  - Anti-AI-slop interactive dashboard (`dashboard/`: React + TypeScript + Tailwind v4 + shadcn/ui + Magic UI + Aceternity UI + Recharts) built (`dist/` 0 errors) and visually verified via Playwright (0 console/page errors).
+  - Public GitHub repository created and pushed: `https://github.com/9553943884pavan-alt/kirana10-analytics-2026` (raw CSVs excluded via `.gitignore`).
+  - Live interactive dashboard deployed on Render and verified via Playwright (`HTTP 200`, `0` errors): `https://kirana10-board-dashboard.onrender.com` (`srv-dcjtm0jtqb8s73f7nol0`).
+- **Pending work:** Final user upload of `Team_Sharingan_Round1.pdf`, public GitHub link, and live Render dashboard URL to the Hack4Hack Submission tab before Wed 30 Dec 2026, 11:59 PM IST.
 
 ## Research State (Scientific Brain V2)
 See [docs/research-state.md](docs/research-state.md) for the live adaptive reasoning state, competing hypotheses, falsification criteria, and iteration deltas.
