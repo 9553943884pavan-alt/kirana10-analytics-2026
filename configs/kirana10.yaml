@@ -1,0 +1,106 @@
+# Kirana10 Analytics Challenge 2026 — Master Configuration
+# All paths, team metadata, business rules, cost-model parameters, and thresholds live here.
+
+project:
+  name: kirana10-analytics-2026
+  team_name: Team_Sharingan
+  team_code: 1B7377
+  github_owner: 9553943884pavan-alt
+  github_repo_name: kirana10-analytics-2026
+  timezone: Asia/Kolkata
+  week_start_day: Monday
+  analysis_start_date_ist: "2026-04-01"
+  analysis_end_date_ist: "2026-11-30"
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  docs_dir: docs
+  experiments_dir: experiments
+  figures_dir: outputs/figures
+  reports_dir: outputs/reports
+  submissions_dir: outputs/submissions
+  files:
+    orders: orders.csv
+    customers: customers.csv
+    refunds: refunds.csv
+    stores: stores.csv
+    marketing_spend: marketing_spend.csv
+    app_sessions: app_sessions_daily.csv
+
+cleaning:
+  qa_customer_prefix: "QA"
+  lab_store_id: "S000"
+  delivered_status: "delivered"
+  cancelled_status: "cancelled"
+  paise_divisor: 100.0
+  pos_paise_stores:
+    - P01
+    - P02
+    - P03
+  pos_cutover_date_ist: "2026-09-15"
+  pos_outlier_gmv_threshold_inr: 10000.0
+  monitored_currency_columns:
+    - gmv
+    - discount
+    - delivery_fee
+
+cost_model:
+  cogs_rate_of_gmv: 0.76
+  rider_base_payout_inr: 32.0
+  rider_per_minute_inr: 1.50
+  packaging_cost_inr: 6.0
+  payment_gateway_rate: 0.018
+  payment_gateway_methods:
+    - UPI
+    - card
+  cod_method: COD
+
+sla:
+  late_grace_minutes: 5.0
+  broken_store_late_threshold: 0.25
+
+cohorts:
+  repeat_window_hours: 720.0
+  signup_cutoff_ist: "2026-04-01"
+  a4_first_order_month: "2026-07"
+  a5_first_order_start_ist: "2026-04-01"
+  a5_first_order_end_ist: "2026-08-31"
+
+campaigns:
+  festive_coupon_code: "FEST50"
+  festive_launch_date_ist: "2026-10-01"
+  pre_festive_months:
+    - "2026-08"
+    - "2026-09"
+  festive_months:
+    - "2026-10"
+    - "2026-11"
+
+app_experiment:
+  start_date_ist: "2026-09-01"
+  end_date_ist: "2026-11-30"
+  control_version: "4.9"
+  treatment_version: "5.0"
+
+marketing:
+  target_month: "2026-10"
+  paid_channels:
+    - google_ads
+    - meta_ads
+    - referral
+    - influencer
+
+dashboard_benchmark:
+  april_reported_gmv_crore: 2.04
+  november_reported_gmv_crore: 3.70
+  reported_growth_pct: 81.0
+
+eda:
+  top_n_preview: 10
+  fraud_min_refunds_per_rider: 20
+  fraud_rider_min_rate: 0.15
+  fraud_customer_min_ring_refunds: 3
+  fraud_hyd_min_total_refunds: 5
+  fraud_refund_rate_zscore: 3.0
+  device_sharing_min_accounts: 3

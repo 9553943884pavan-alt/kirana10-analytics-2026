@@ -1,0 +1,59 @@
+{
+  "dataset": {
+    "raw_orders_rows": 498666,
+    "exact_duplicate_order_rows": 2886,
+    "qa_and_s000_order_rows_dedup": 2532,
+    "pune_pos_paise_rows_dedup_real": 21321,
+    "clean_delivered_orders": 473660,
+    "customers_rows": 83091,
+    "non_qa_customers": 82851,
+    "refunds_rows": 16761,
+    "stores_rows": 26,
+    "marketing_spend_rows": 5761,
+    "app_sessions_rows": 2169
+  },
+  "experiments": {
+    "completed": 3,
+    "baseline_score": null,
+    "best_score": null
+  },
+  "resources": {
+    "gpu_hours": 0,
+    "storage_gb": 0.055
+  },
+  "domain_metrics": {
+    "part_a": {
+      "A1": 473660,
+      "A2": 24441777,
+      "A3_sep": 18.13,
+      "A3_nov": -69.92,
+      "A4_cohort": 7297,
+      "A4_repeat_pct": 71.5,
+      "A5_late_pct": 58.52,
+      "A5_ontime_pct": 71.75,
+      "A6_store": "B03",
+      "A6_monday": "2026-09-07",
+      "A7_riders": ["RD1598", "RD6214", "RD8567", "RD9255"],
+      "A7_accounts": 126,
+      "A7_refund_inr": 2064098,
+      "A8_conv_49": 10.227,
+      "A8_conv_50": 7.731,
+      "A8_weighted_diff_pp": 0.736,
+      "A8_verdict": "better",
+      "A9_existing_pct": 67.31,
+      "A9_aug_sep_gmv": 432.09,
+      "A9_oct_nov_gmv": 388.13,
+      "A10_cac_google": 224.82,
+      "A10_cac_meta": 181.06,
+      "A10_cac_referral": 115.74,
+      "A10_cac_influencer": 3711.42
+    },
+    "margin_bridge_sep_to_nov": {
+      "sep_cm": 18.1296,
+      "nov_cm": -69.9221,
+      "total_delta": -88.0518,
+      "residual_exact": -1.42e-14,
+      "disjoint_90_day_monthly_recovery_lakh": 65.71
+    }
+  }
+}

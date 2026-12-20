@@ -1,0 +1,1387 @@
+{
+  "pos_cutover_exact": {
+    "pune_stores": [
+      "P01",
+      "P02",
+      "P03"
+    ],
+    "other_stores_max_gmv": 2320.85,
+    "other_stores_max_delivery_fee": 40.0,
+    "pune_pre_2026_09_15_max_gmv": 2865.5,
+    "pune_pre_2026_09_15_fractional_gmv_rows": 28100,
+    "pune_post_2026_09_15_rows": 21321,
+    "pune_post_2026_09_15_min_gmv": 6491.0,
+    "pune_post_2026_09_15_fractional_gmv_rows": 0,
+    "pune_post_2026_09_15_small_gmv_rows": [
+      {
+        "order_id": "OD05558622",
+        "store_id": "P03",
+        "order_ts_ist": "2026-09-22 21:05:29+05:30",
+        "items": 1,
+        "gmv": 9936.0,
+        "discount": 0.0,
+        "delivery_fee": 2500.0
+      },
+      {
+        "order_id": "OD05805857",
+        "store_id": "P03",
+        "order_ts_ist": "2026-09-27 19:13:45+05:30",
+        "items": 1,
+        "gmv": 9747.0,
+        "discount": 0.0,
+        "delivery_fee": 2500.0
+      },
+      {
+        "order_id": "OD05983669",
+        "store_id": "P02",
+        "order_ts_ist": "2026-09-29 20:19:23+05:30",
+        "items": 1,
+        "gmv": 9213.0,
+        "discount": 0.0,
+        "delivery_fee": 2500.0
+      },
+      {
+        "order_id": "OD05730035",
+        "store_id": "P03",
+        "order_ts_ist": "2026-10-12 00:27:41+05:30",
+        "items": 1,
+        "gmv": 9980.0,
+        "discount": 0.0,
+        "delivery_fee": 4000.0
+      },
+      {
+        "order_id": "OD05039808",
+        "store_id": "P03",
+        "order_ts_ist": "2026-10-29 23:14:46+05:30",
+        "items": 1,
+        "gmv": 8827.0,
+        "discount": 0.0,
+        "delivery_fee": 4000.0
+      },
+      {
+        "order_id": "OD05719568",
+        "store_id": "P01",
+        "order_ts_ist": "2026-11-10 20:54:09+05:30",
+        "items": 1,
+        "gmv": 6491.0,
+        "discount": 0.0,
+        "delivery_fee": 2500.0
+      },
+      {
+        "order_id": "OD06110826",
+        "store_id": "P02",
+        "order_ts_ist": "2026-11-12 21:45:36+05:30",
+        "items": 1,
+        "gmv": 9800.0,
+        "discount": 0.0,
+        "delivery_fee": 2500.0
+      },
+      {
+        "order_id": "OD06151888",
+        "store_id": "P01",
+        "order_ts_ist": "2026-11-14 09:54:07+05:30",
+        "items": 1,
+        "gmv": 9540.0,
+        "discount": 0.0,
+        "delivery_fee": 2500.0
+      },
+      {
+        "order_id": "OD06117850",
+        "store_id": "P02",
+        "order_ts_ist": "2026-11-20 18:08:20+05:30",
+        "items": 1,
+        "gmv": 8016.0,
+        "discount": 0.0,
+        "delivery_fee": 2500.0
+      }
+    ],
+    "pune_daily_around_cutover": [
+      {
+        "store_id": "P01",
+        "date_ist": "2026-09-12",
+        "rows": 65,
+        "min_gmv": 150.44,
+        "median_gmv": 361.79,
+        "max_gmv": 966.4,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P01",
+        "date_ist": "2026-09-13",
+        "rows": 65,
+        "min_gmv": 162.51,
+        "median_gmv": 384.99,
+        "max_gmv": 936.45,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P01",
+        "date_ist": "2026-09-14",
+        "rows": 57,
+        "min_gmv": 155.46,
+        "median_gmv": 383.65,
+        "max_gmv": 823.79,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P01",
+        "date_ist": "2026-09-15",
+        "rows": 71,
+        "min_gmv": 18740.0,
+        "median_gmv": 41739.0,
+        "max_gmv": 143506.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P01",
+        "date_ist": "2026-09-16",
+        "rows": 78,
+        "min_gmv": 12470.0,
+        "median_gmv": 44588.0,
+        "max_gmv": 154053.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P01",
+        "date_ist": "2026-09-17",
+        "rows": 60,
+        "min_gmv": 17809.0,
+        "median_gmv": 37075.0,
+        "max_gmv": 128745.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P01",
+        "date_ist": "2026-09-18",
+        "rows": 61,
+        "min_gmv": 16026.0,
+        "median_gmv": 40163.0,
+        "max_gmv": 88054.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P02",
+        "date_ist": "2026-09-12",
+        "rows": 66,
+        "min_gmv": 186.76,
+        "median_gmv": 440.525,
+        "max_gmv": 950.26,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P02",
+        "date_ist": "2026-09-13",
+        "rows": 71,
+        "min_gmv": 122.53,
+        "median_gmv": 411.57,
+        "max_gmv": 1145.2,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P02",
+        "date_ist": "2026-09-14",
+        "rows": 73,
+        "min_gmv": 170.1,
+        "median_gmv": 375.61,
+        "max_gmv": 1830.38,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P02",
+        "date_ist": "2026-09-15",
+        "rows": 78,
+        "min_gmv": 14080.0,
+        "median_gmv": 38316.0,
+        "max_gmv": 105112.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P02",
+        "date_ist": "2026-09-16",
+        "rows": 60,
+        "min_gmv": 14670.0,
+        "median_gmv": 39683.5,
+        "max_gmv": 109346.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P02",
+        "date_ist": "2026-09-17",
+        "rows": 70,
+        "min_gmv": 18107.0,
+        "median_gmv": 50331.5,
+        "max_gmv": 133189.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P02",
+        "date_ist": "2026-09-18",
+        "rows": 60,
+        "min_gmv": 16849.0,
+        "median_gmv": 39467.5,
+        "max_gmv": 98622.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P03",
+        "date_ist": "2026-09-12",
+        "rows": 57,
+        "min_gmv": 133.46,
+        "median_gmv": 386.45,
+        "max_gmv": 847.59,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P03",
+        "date_ist": "2026-09-13",
+        "rows": 73,
+        "min_gmv": 97.72,
+        "median_gmv": 377.76,
+        "max_gmv": 1144.35,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P03",
+        "date_ist": "2026-09-14",
+        "rows": 81,
+        "min_gmv": 162.61,
+        "median_gmv": 387.13,
+        "max_gmv": 1143.97,
+        "min_delivery_fee_pos": 15.0
+      },
+      {
+        "store_id": "P03",
+        "date_ist": "2026-09-15",
+        "rows": 56,
+        "min_gmv": 13776.0,
+        "median_gmv": 38207.5,
+        "max_gmv": 79971.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P03",
+        "date_ist": "2026-09-16",
+        "rows": 75,
+        "min_gmv": 15077.0,
+        "median_gmv": 38582.0,
+        "max_gmv": 80802.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P03",
+        "date_ist": "2026-09-17",
+        "rows": 62,
+        "min_gmv": 14976.0,
+        "median_gmv": 39861.0,
+        "max_gmv": 99246.0,
+        "min_delivery_fee_pos": 1500.0
+      },
+      {
+        "store_id": "P03",
+        "date_ist": "2026-09-18",
+        "rows": 57,
+        "min_gmv": 19774.0,
+        "median_gmv": 40121.0,
+        "max_gmv": 126338.0,
+        "min_delivery_fee_pos": 1500.0
+      }
+    ]
+  },
+  "dashboard_exact_match": {
+    "raw_all_utc_unfixed_pos": {
+      "apr_cr": 2.0414,
+      "nov_cr": 39.8899,
+      "growth_pct": 1854.06
+    },
+    "raw_all_utc_fixed_pos": {
+      "apr_cr": 2.0414,
+      "nov_cr": 3.6968,
+      "growth_pct": 81.09
+    },
+    "raw_all_ist_fixed_pos": {
+      "apr_cr": 2.0401,
+      "nov_cr": 3.7021,
+      "growth_pct": 81.47
+    },
+    "raw_deliv_ist_fixed_pos": {
+      "apr_cr": 1.96,
+      "nov_cr": 3.5543,
+      "growth_pct": 81.34
+    },
+    "dedup_all_ist_fixed_pos": {
+      "apr_cr": 2.027,
+      "nov_cr": 3.6823,
+      "growth_pct": 81.66
+    },
+    "clean_deliv_ist_fixed_pos": {
+      "apr_cr": 1.9417,
+      "nov_cr": 3.5266,
+      "growth_pct": 81.63
+    },
+    "raw_all_ist_no_pune": {
+      "apr_cr": 1.8318,
+      "nov_cr": 3.3361,
+      "growth_pct": 82.12
+    },
+    "raw_all_utc_nov_by_store_cr": {
+      "P02": 12.439,
+      "P03": 12.3297,
+      "P01": 11.7899,
+      "H03": 0.2059,
+      "H02": 0.2031,
+      "B02": 0.1763,
+      "B01": 0.1728,
+      "B04": 0.1716,
+      "B05": 0.1681,
+      "D01": 0.167
+    }
+  },
+  "hyderabad_refund_ring": {
+    "ring_riders": [
+      "RD1598",
+      "RD6214",
+      "RD8567",
+      "RD9255"
+    ],
+    "ring_riders_stores": {
+      "RD1598:H02": 2537,
+      "RD6214:H03": 2422,
+      "RD8567:H03": 2495,
+      "RD9255:H02": 2459
+    },
+    "customers_by_ring_rider_refund_count": [
+      {
+        "ring_rider_refunds": 0,
+        "customers": 3433,
+        "median_all_refund_rate": 0.0,
+        "median_total_orders": 7.0,
+        "median_avg_gmv": 405.705,
+        "total_refund_inr": 76402.26,
+        "unique_devices": 3432
+      },
+      {
+        "ring_rider_refunds": 1,
+        "customers": 157,
+        "median_all_refund_rate": 0.125,
+        "median_total_orders": 9.0,
+        "median_avg_gmv": 410.0466666666666,
+        "total_refund_inr": 23096.17,
+        "unique_devices": 157
+      },
+      {
+        "ring_rider_refunds": 2,
+        "customers": 7,
+        "median_all_refund_rate": 0.25,
+        "median_total_orders": 12.0,
+        "median_avg_gmv": 415.06625,
+        "total_refund_inr": 2118.28,
+        "unique_devices": 7
+      },
+      {
+        "ring_rider_refunds": 9,
+        "customers": 3,
+        "median_all_refund_rate": 0.75,
+        "median_total_orders": 16.0,
+        "median_avg_gmv": 786.62,
+        "total_refund_inr": 23971.95,
+        "unique_devices": 2
+      },
+      {
+        "ring_rider_refunds": 10,
+        "customers": 1,
+        "median_all_refund_rate": 0.6666666666666666,
+        "median_total_orders": 15.0,
+        "median_avg_gmv": 735.2073333333334,
+        "total_refund_inr": 6388.06,
+        "unique_devices": 1
+      },
+      {
+        "ring_rider_refunds": 11,
+        "customers": 3,
+        "median_all_refund_rate": 0.7058823529411765,
+        "median_total_orders": 17.0,
+        "median_avg_gmv": 736.625,
+        "total_refund_inr": 25202.22,
+        "unique_devices": 3
+      },
+      {
+        "ring_rider_refunds": 12,
+        "customers": 5,
+        "median_all_refund_rate": 0.6666666666666666,
+        "median_total_orders": 24.0,
+        "median_avg_gmv": 737.7209523809523,
+        "total_refund_inr": 50453.71,
+        "unique_devices": 3
+      },
+      {
+        "ring_rider_refunds": 13,
+        "customers": 2,
+        "median_all_refund_rate": 0.8640350877192983,
+        "median_total_orders": 18.5,
+        "median_avg_gmv": 731.7617543859649,
+        "total_refund_inr": 20655.35,
+        "unique_devices": 2
+      },
+      {
+        "ring_rider_refunds": 14,
+        "customers": 9,
+        "median_all_refund_rate": 0.6818181818181818,
+        "median_total_orders": 26.0,
+        "median_avg_gmv": 735.7013636363637,
+        "total_refund_inr": 101007.43000000001,
+        "unique_devices": 5
+      },
+      {
+        "ring_rider_refunds": 15,
+        "customers": 6,
+        "median_all_refund_rate": 0.7503703703703704,
+        "median_total_orders": 26.0,
+        "median_avg_gmv": 760.1765454545455,
+        "total_refund_inr": 76765.95999999999,
+        "unique_devices": 5
+      },
+      {
+        "ring_rider_refunds": 16,
+        "customers": 7,
+        "median_all_refund_rate": 0.6896551724137931,
+        "median_total_orders": 29.0,
+        "median_avg_gmv": 727.1344827586207,
+        "total_refund_inr": 84184.79000000001,
+        "unique_devices": 6
+      },
+      {
+        "ring_rider_refunds": 17,
+        "customers": 8,
+        "median_all_refund_rate": 0.6985887096774194,
+        "median_total_orders": 29.0,
+        "median_avg_gmv": 744.7860433467741,
+        "total_refund_inr": 101593.55,
+        "unique_devices": 5
+      },
+      {
+        "ring_rider_refunds": 18,
+        "customers": 6,
+        "median_all_refund_rate": 0.7997775305895439,
+        "median_total_orders": 30.0,
+        "median_avg_gmv": 747.1822580645162,
+        "total_refund_inr": 91860.81,
+        "unique_devices": 4
+      },
+      {
+        "ring_rider_refunds": 19,
+        "customers": 8,
+        "median_all_refund_rate": 0.7419354838709677,
+        "median_total_orders": 31.0,
+        "median_avg_gmv": 725.9243464052288,
+        "total_refund_inr": 115718.98,
+        "unique_devices": 5
+      },
+      {
+        "ring_rider_refunds": 20,
+        "customers": 6,
+        "median_all_refund_rate": 0.7997775305895439,
+        "median_total_orders": 29.0,
+        "median_avg_gmv": 760.9143103448275,
+        "total_refund_inr": 88882.16,
+        "unique_devices": 6
+      },
+      {
+        "ring_rider_refunds": 21,
+        "customers": 7,
+        "median_all_refund_rate": 0.7272727272727273,
+        "median_total_orders": 35.0,
+        "median_avg_gmv": 746.4331428571428,
+        "total_refund_inr": 118394.5,
+        "unique_devices": 5
+      },
+      {
+        "ring_rider_refunds": 22,
+        "customers": 7,
+        "median_all_refund_rate": 0.7222222222222222,
+        "median_total_orders": 36.0,
+        "median_avg_gmv": 745.0705128205128,
+        "total_refund_inr": 123429.45,
+        "unique_devices": 7
+      },
+      {
+        "ring_rider_refunds": 23,
+        "customers": 5,
+        "median_all_refund_rate": 0.7878787878787878,
+        "median_total_orders": 36.0,
+        "median_avg_gmv": 758.8048936170213,
+        "total_refund_inr": 93971.22,
+        "unique_devices": 4
+      },
+      {
+        "ring_rider_refunds": 24,
+        "customers": 4,
+        "median_all_refund_rate": 0.7909982174688057,
+        "median_total_orders": 34.5,
+        "median_avg_gmv": 772.2477094474153,
+        "total_refund_inr": 78731.38,
+        "unique_devices": 3
+      },
+      {
+        "ring_rider_refunds": 25,
+        "customers": 9,
+        "median_all_refund_rate": 0.7837837837837838,
+        "median_total_orders": 37.0,
+        "median_avg_gmv": 755.3556756756757,
+        "total_refund_inr": 172034.29,
+        "unique_devices": 7
+      },
+      {
+        "ring_rider_refunds": 26,
+        "customers": 5,
+        "median_all_refund_rate": 0.717948717948718,
+        "median_total_orders": 39.0,
+        "median_avg_gmv": 741.6354000000001,
+        "total_refund_inr": 99020.5,
+        "unique_devices": 5
+      },
+      {
+        "ring_rider_refunds": 27,
+        "customers": 4,
+        "median_all_refund_rate": 0.7683363148479427,
+        "median_total_orders": 41.0,
+        "median_avg_gmv": 724.592419250646,
+        "total_refund_inr": 81690.04000000001,
+        "unique_devices": 3
+      },
+      {
+        "ring_rider_refunds": 28,
+        "customers": 5,
+        "median_all_refund_rate": 0.7380952380952381,
+        "median_total_orders": 43.0,
+        "median_avg_gmv": 759.056976744186,
+        "total_refund_inr": 106840.24,
+        "unique_devices": 4
+      },
+      {
+        "ring_rider_refunds": 29,
+        "customers": 1,
+        "median_all_refund_rate": 0.7111111111111111,
+        "median_total_orders": 45.0,
+        "median_avg_gmv": 712.4215555555555,
+        "total_refund_inr": 19372.85,
+        "unique_devices": 1
+      },
+      {
+        "ring_rider_refunds": 30,
+        "customers": 3,
+        "median_all_refund_rate": 0.825,
+        "median_total_orders": 40.0,
+        "median_avg_gmv": 721.9123404255319,
+        "total_refund_inr": 66630.01,
+        "unique_devices": 2
+      },
+      {
+        "ring_rider_refunds": 31,
+        "customers": 4,
+        "median_all_refund_rate": 0.8047619047619048,
+        "median_total_orders": 43.5,
+        "median_avg_gmv": 725.2879465811966,
+        "total_refund_inr": 93152.48000000001,
+        "unique_devices": 4
+      },
+      {
+        "ring_rider_refunds": 32,
+        "customers": 2,
+        "median_all_refund_rate": 0.8474999999999999,
+        "median_total_orders": 49.0,
+        "median_avg_gmv": 737.6369583333334,
+        "total_refund_inr": 55978.78,
+        "unique_devices": 2
+      },
+      {
+        "ring_rider_refunds": 33,
+        "customers": 2,
+        "median_all_refund_rate": 0.7745358090185677,
+        "median_total_orders": 55.0,
+        "median_avg_gmv": 740.7082957559682,
+        "total_refund_inr": 56212.399999999994,
+        "unique_devices": 1
+      },
+      {
+        "ring_rider_refunds": 34,
+        "customers": 1,
+        "median_all_refund_rate": 0.76,
+        "median_total_orders": 50.0,
+        "median_avg_gmv": 718.9356,
+        "total_refund_inr": 23055.39,
+        "unique_devices": 1
+      },
+      {
+        "ring_rider_refunds": 35,
+        "customers": 1,
+        "median_all_refund_rate": 0.7049180327868853,
+        "median_total_orders": 61.0,
+        "median_avg_gmv": 803.8744262295081,
+        "total_refund_inr": 30960.48,
+        "unique_devices": 1
+      },
+      {
+        "ring_rider_refunds": 36,
+        "customers": 1,
+        "median_all_refund_rate": 0.7678571428571429,
+        "median_total_orders": 56.0,
+        "median_avg_gmv": 782.9669642857143,
+        "total_refund_inr": 31104.31,
+        "unique_devices": 1
+      },
+      {
+        "ring_rider_refunds": 37,
+        "customers": 1,
+        "median_all_refund_rate": 0.8235294117647058,
+        "median_total_orders": 51.0,
+        "median_avg_gmv": 747.6339215686274,
+        "total_refund_inr": 26834.93,
+        "unique_devices": 1
+      }
+    ],
+    "high_refund_customers_ge3_by_city": [
+      {
+        "city": "Bengaluru",
+        "in_ring_riders": false,
+        "customers": 42,
+        "refund_inr": 15161.93
+      },
+      {
+        "city": "Delhi",
+        "in_ring_riders": false,
+        "customers": 40,
+        "refund_inr": 14471.66
+      },
+      {
+        "city": "Hyderabad",
+        "in_ring_riders": false,
+        "customers": 46,
+        "refund_inr": 15442.53
+      },
+      {
+        "city": "Hyderabad",
+        "in_ring_riders": true,
+        "customers": 129,
+        "refund_inr": 2065128.33
+      },
+      {
+        "city": "Jaipur",
+        "in_ring_riders": false,
+        "customers": 12,
+        "refund_inr": 4527.89
+      },
+      {
+        "city": "Lucknow",
+        "in_ring_riders": false,
+        "customers": 9,
+        "refund_inr": 3430.3
+      },
+      {
+        "city": "Mumbai",
+        "in_ring_riders": false,
+        "customers": 30,
+        "refund_inr": 10747.59
+      },
+      {
+        "city": "Pune",
+        "in_ring_riders": false,
+        "customers": 14,
+        "refund_inr": 4969.03
+      }
+    ],
+    "ring_suspect_ge3_summary": {
+      "accounts": 126,
+      "unique_devices": 9,
+      "unique_pincodes": 2,
+      "total_refund_inr": 2064098.22,
+      "refund_reasons": {
+        "item_missing": 3124
+      },
+      "payment_methods": {
+        "UPI": 4194
+      },
+      "monthly_trend": [
+        {
+          "month_ist": "2026-08",
+          "orders": 357,
+          "refunds": 267,
+          "refund_inr": 190278.35
+        },
+        {
+          "month_ist": "2026-09",
+          "orders": 927,
+          "refunds": 694,
+          "refund_inr": 507277.67
+        },
+        {
+          "month_ist": "2026-10",
+          "orders": 1490,
+          "refunds": 1120,
+          "refund_inr": 715065.17
+        },
+        {
+          "month_ist": "2026-11",
+          "orders": 1420,
+          "refunds": 1043,
+          "refund_inr": 651477.03
+        }
+      ]
+    }
+  },
+  "device_clusters_and_abuse": {
+    "shared_device_count": 47,
+    "shared_account_count": 245,
+    "shared_accounts_by_city": {
+      "Hyderabad": 139,
+      "Mumbai": 52,
+      "Bengaluru": 39,
+      "Delhi": 9,
+      "Pune": 6
+    },
+    "shared_accounts_by_channel": {
+      "organic": 101,
+      "referral": 79,
+      "meta_ads": 37,
+      "google_ads": 28
+    },
+    "shared_orders_count": 4759,
+    "shared_orders_coupons": {
+      "FEST50": 2343,
+      "NaN": 1959,
+      "SAVE30": 246,
+      "WELCOME100": 211
+    },
+    "shared_orders_total_refund_inr": 2065917.3,
+    "shared_orders_total_discount_inr": 379104.22,
+    "top_10_devices": [
+      {
+        "device_id": "DVc3d4a0a1c1",
+        "accounts": 22,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "referral": "9",
+          "organic": "8",
+          "meta_ads": "5"
+        }
+      },
+      {
+        "device_id": "DV695def138f",
+        "accounts": 18,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "referral": "11",
+          "organic": "4",
+          "meta_ads": "3"
+        }
+      },
+      {
+        "device_id": "DVbfbdb29adb",
+        "accounts": 17,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "referral": "8",
+          "organic": "5",
+          "meta_ads": "4"
+        }
+      },
+      {
+        "device_id": "DV69372d772e",
+        "accounts": 16,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "referral": "8",
+          "organic": "5",
+          "meta_ads": "3"
+        }
+      },
+      {
+        "device_id": "DVd2a6c059ce",
+        "accounts": 15,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "referral": "7",
+          "organic": "5",
+          "meta_ads": "3"
+        }
+      },
+      {
+        "device_id": "DV0b9e903256",
+        "accounts": 13,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "referral": "8",
+          "organic": "3",
+          "meta_ads": "2"
+        }
+      },
+      {
+        "device_id": "DVdc4ff0bbea",
+        "accounts": 10,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "organic": "9",
+          "referral": "1"
+        }
+      },
+      {
+        "device_id": "DVd864d76ace",
+        "accounts": 10,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "organic": "4",
+          "referral": "3",
+          "meta_ads": "3"
+        }
+      },
+      {
+        "device_id": "DV8971ec2f96",
+        "accounts": 7,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "organic": "5",
+          "referral": "1",
+          "google_ads": "1"
+        }
+      },
+      {
+        "device_id": "DVceeb4b66f8",
+        "accounts": 5,
+        "cities": [
+          "Hyderabad"
+        ],
+        "channels": {
+          "referral": "3",
+          "organic": "1",
+          "meta_ads": "1"
+        }
+      }
+    ]
+  },
+  "marketing_and_signups": {
+    "monthly_signups_by_channel": {
+      "2026-01": {
+        "google_ads": 1175,
+        "influencer": 0,
+        "meta_ads": 989,
+        "organic": 2552,
+        "referral": 765
+      },
+      "2026-02": {
+        "google_ads": 1030,
+        "influencer": 0,
+        "meta_ads": 868,
+        "organic": 2266,
+        "referral": 771
+      },
+      "2026-03": {
+        "google_ads": 1219,
+        "influencer": 0,
+        "meta_ads": 1018,
+        "organic": 2485,
+        "referral": 862
+      },
+      "2026-04": {
+        "google_ads": 1184,
+        "influencer": 0,
+        "meta_ads": 1051,
+        "organic": 2056,
+        "referral": 776
+      },
+      "2026-05": {
+        "google_ads": 1369,
+        "influencer": 0,
+        "meta_ads": 1167,
+        "organic": 2368,
+        "referral": 922
+      },
+      "2026-06": {
+        "google_ads": 1618,
+        "influencer": 0,
+        "meta_ads": 1299,
+        "organic": 2537,
+        "referral": 1032
+      },
+      "2026-07": {
+        "google_ads": 1842,
+        "influencer": 0,
+        "meta_ads": 1435,
+        "organic": 2827,
+        "referral": 1238
+      },
+      "2026-08": {
+        "google_ads": 2007,
+        "influencer": 0,
+        "meta_ads": 1667,
+        "organic": 3305,
+        "referral": 1404
+      },
+      "2026-09": {
+        "google_ads": 2063,
+        "influencer": 197,
+        "meta_ads": 1740,
+        "organic": 3406,
+        "referral": 1385
+      },
+      "2026-10": {
+        "google_ads": 2852,
+        "influencer": 259,
+        "meta_ads": 2385,
+        "organic": 4799,
+        "referral": 1984
+      },
+      "2026-11": {
+        "google_ads": 2975,
+        "influencer": 272,
+        "meta_ads": 2416,
+        "organic": 4941,
+        "referral": 2073
+      }
+    },
+    "october_cac_preview": {
+      "google_ads": {
+        "spend_inr": 641183.22,
+        "signups": 2852,
+        "cac_inr": 224.82
+      },
+      "meta_ads": {
+        "spend_inr": 431818.65,
+        "signups": 2385,
+        "cac_inr": 181.06
+      },
+      "referral": {
+        "spend_inr": 229637.61,
+        "signups": 1984,
+        "cac_inr": 115.74
+      },
+      "influencer": {
+        "spend_inr": 961257.68,
+        "signups": 259,
+        "cac_inr": 3711.42
+      }
+    },
+    "channel_quality_apr_nov_signups": [
+      {
+        "acquisition_channel": "google_ads",
+        "signups": 15910,
+        "ordered_pct": 99.21,
+        "repeat_pct": 75.98,
+        "avg_orders": 5.1371,
+        "avg_gmv": 2102.54
+      },
+      {
+        "acquisition_channel": "influencer",
+        "signups": 728,
+        "ordered_pct": 98.9,
+        "repeat_pct": 69.23,
+        "avg_orders": 3.4863,
+        "avg_gmv": 1411.53
+      },
+      {
+        "acquisition_channel": "meta_ads",
+        "signups": 13160,
+        "ordered_pct": 99.2,
+        "repeat_pct": 76.3,
+        "avg_orders": 5.2573,
+        "avg_gmv": 2171.05
+      },
+      {
+        "acquisition_channel": "organic",
+        "signups": 26239,
+        "ordered_pct": 99.06,
+        "repeat_pct": 75.8,
+        "avg_orders": 5.2355,
+        "avg_gmv": 2162.82
+      },
+      {
+        "acquisition_channel": "referral",
+        "signups": 10814,
+        "ordered_pct": 99.15,
+        "repeat_pct": 75.79,
+        "avg_orders": 5.2816,
+        "avg_gmv": 2220.23
+      }
+    ]
+  },
+  "coupon_and_fest50_anatomy": {
+    "by_coupon": [
+      {
+        "coupon_clean": "FEST50",
+        "orders": 96277,
+        "avg_gmv": 422.19,
+        "avg_discount": 150.0,
+        "min_gmv": 299.0,
+        "max_discount": 150.0,
+        "total_discount_inr": 14441458.82
+      },
+      {
+        "coupon_clean": "NONE",
+        "orders": 284292,
+        "avg_gmv": 408.41,
+        "avg_discount": 0.0,
+        "min_gmv": 53.43,
+        "max_discount": 0.0,
+        "total_discount_inr": 0.0
+      },
+      {
+        "coupon_clean": "SAVE30",
+        "orders": 29166,
+        "avg_gmv": 450.94,
+        "avg_discount": 30.0,
+        "min_gmv": 249.0,
+        "max_discount": 30.0,
+        "total_discount_inr": 874980.0
+      },
+      {
+        "coupon_clean": "WELCOME100",
+        "orders": 63925,
+        "avg_gmv": 417.54,
+        "avg_discount": 92.38,
+        "min_gmv": 65.25,
+        "max_discount": 100.0,
+        "total_discount_inr": 5905255.35
+      }
+    ],
+    "monthly_orders_by_coupon": {
+      "2026-04": {
+        "FEST50": 0,
+        "NONE": 36937,
+        "SAVE30": 3894,
+        "WELCOME100": 4741
+      },
+      "2026-05": {
+        "FEST50": 0,
+        "NONE": 36287,
+        "SAVE30": 3764,
+        "WELCOME100": 5576
+      },
+      "2026-06": {
+        "FEST50": 0,
+        "NONE": 36164,
+        "SAVE30": 3636,
+        "WELCOME100": 6242
+      },
+      "2026-07": {
+        "FEST50": 0,
+        "NONE": 39240,
+        "SAVE30": 4227,
+        "WELCOME100": 7051
+      },
+      "2026-08": {
+        "FEST50": 0,
+        "NONE": 43093,
+        "SAVE30": 4517,
+        "WELCOME100": 8014
+      },
+      "2026-09": {
+        "FEST50": 0,
+        "NONE": 45256,
+        "SAVE30": 4694,
+        "WELCOME100": 8436
+      },
+      "2026-10": {
+        "FEST50": 46773,
+        "NONE": 22264,
+        "SAVE30": 2123,
+        "WELCOME100": 11698
+      },
+      "2026-11": {
+        "FEST50": 49504,
+        "NONE": 25051,
+        "SAVE30": 2311,
+        "WELCOME100": 12167
+      }
+    }
+  },
+  "store_dynamics": {
+    "monthly_network_ops": [
+      {
+        "month_ist": "2026-04",
+        "total_orders": 47449,
+        "cancel_rate": 0.0396,
+        "promised_15_share": 0.1509,
+        "delivered_orders": 45572,
+        "late_rate": 0.0292,
+        "avg_delivered_min": 10.28,
+        "late_rate_excl_b03": 0.0292
+      },
+      {
+        "month_ist": "2026-05",
+        "total_orders": 47500,
+        "cancel_rate": 0.0394,
+        "promised_15_share": 0.154,
+        "delivered_orders": 45627,
+        "late_rate": 0.0306,
+        "avg_delivered_min": 10.3,
+        "late_rate_excl_b03": 0.0305
+      },
+      {
+        "month_ist": "2026-06",
+        "total_orders": 47988,
+        "cancel_rate": 0.0406,
+        "promised_15_share": 0.1517,
+        "delivered_orders": 46042,
+        "late_rate": 0.0308,
+        "avg_delivered_min": 10.3,
+        "late_rate_excl_b03": 0.0307
+      },
+      {
+        "month_ist": "2026-07",
+        "total_orders": 52592,
+        "cancel_rate": 0.0394,
+        "promised_15_share": 0.1572,
+        "delivered_orders": 50518,
+        "late_rate": 0.054,
+        "avg_delivered_min": 10.87,
+        "late_rate_excl_b03": 0.0556
+      },
+      {
+        "month_ist": "2026-08",
+        "total_orders": 57929,
+        "cancel_rate": 0.0398,
+        "promised_15_share": 0.1526,
+        "delivered_orders": 55624,
+        "late_rate": 0.0311,
+        "avg_delivered_min": 10.32,
+        "late_rate_excl_b03": 0.0314
+      },
+      {
+        "month_ist": "2026-09",
+        "total_orders": 60716,
+        "cancel_rate": 0.0384,
+        "promised_15_share": 0.1508,
+        "delivered_orders": 58386,
+        "late_rate": 0.0494,
+        "avg_delivered_min": 10.53,
+        "late_rate_excl_b03": 0.0294
+      },
+      {
+        "month_ist": "2026-10",
+        "total_orders": 86365,
+        "cancel_rate": 0.0406,
+        "promised_15_share": 0.152,
+        "delivered_orders": 82858,
+        "late_rate": 0.0831,
+        "avg_delivered_min": 11.53,
+        "late_rate_excl_b03": 0.0594
+      },
+      {
+        "month_ist": "2026-11",
+        "total_orders": 92709,
+        "cancel_rate": 0.0397,
+        "promised_15_share": 0.1527,
+        "delivered_orders": 89033,
+        "late_rate": 0.0793,
+        "avg_delivered_min": 11.49,
+        "late_rate_excl_b03": 0.0574
+      }
+    ],
+    "b03_monthly_trend": [
+      {
+        "month_ist": "2026-04",
+        "orders": 2767,
+        "late_rate": 0.0286,
+        "avg_min": 10.29
+      },
+      {
+        "month_ist": "2026-05",
+        "orders": 2873,
+        "late_rate": 0.0331,
+        "avg_min": 10.29
+      },
+      {
+        "month_ist": "2026-06",
+        "orders": 3005,
+        "late_rate": 0.0316,
+        "avg_min": 10.14
+      },
+      {
+        "month_ist": "2026-07",
+        "orders": 3169,
+        "late_rate": 0.0306,
+        "avg_min": 10.32
+      },
+      {
+        "month_ist": "2026-08",
+        "orders": 3073,
+        "late_rate": 0.026,
+        "avg_min": 10.33
+      },
+      {
+        "month_ist": "2026-09",
+        "orders": 2904,
+        "late_rate": 0.4329,
+        "avg_min": 15.35
+      },
+      {
+        "month_ist": "2026-10",
+        "orders": 3150,
+        "late_rate": 0.6825,
+        "avg_min": 17.9
+      },
+      {
+        "month_ist": "2026-11",
+        "orders": 3102,
+        "late_rate": 0.686,
+        "avg_min": 17.76
+      }
+    ]
+  },
+  "monthly_cm_decomposition": {
+    "monthly_unit_economics": [
+      {
+        "month_ist": "2026-04",
+        "orders": 45572,
+        "avg_items": 4.81,
+        "avg_gmv": 426.07,
+        "avg_gross_margin": 102.26,
+        "avg_discount": 12.14,
+        "avg_delivery_fee": 2.4,
+        "avg_net_revenue": 416.33,
+        "avg_rider_payout": 47.43,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 6.17,
+        "avg_refund": 3.13,
+        "avg_cm": 29.78,
+        "pct_orders_negative_cm": 20.58,
+        "total_cm_lakh": 13.57
+      },
+      {
+        "month_ist": "2026-05",
+        "orders": 45627,
+        "avg_items": 4.81,
+        "avg_gmv": 425.75,
+        "avg_gross_margin": 102.18,
+        "avg_discount": 13.71,
+        "avg_delivery_fee": 2.47,
+        "avg_net_revenue": 414.5,
+        "avg_rider_payout": 47.45,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 6.13,
+        "avg_refund": 3.06,
+        "avg_cm": 28.29,
+        "pct_orders_negative_cm": 21.76,
+        "total_cm_lakh": 12.91
+      },
+      {
+        "month_ist": "2026-06",
+        "orders": 46042,
+        "avg_items": 4.79,
+        "avg_gmv": 423.95,
+        "avg_gross_margin": 101.75,
+        "avg_discount": 14.79,
+        "avg_delivery_fee": 2.44,
+        "avg_net_revenue": 411.6,
+        "avg_rider_payout": 47.45,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 6.1,
+        "avg_refund": 3.23,
+        "avg_cm": 26.62,
+        "pct_orders_negative_cm": 23.02,
+        "total_cm_lakh": 12.26
+      },
+      {
+        "month_ist": "2026-07",
+        "orders": 50518,
+        "avg_items": 4.82,
+        "avg_gmv": 426.2,
+        "avg_gross_margin": 102.29,
+        "avg_discount": 15.3,
+        "avg_delivery_fee": 2.45,
+        "avg_net_revenue": 413.36,
+        "avg_rider_payout": 48.3,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 6.11,
+        "avg_refund": 3.33,
+        "avg_cm": 25.71,
+        "pct_orders_negative_cm": 24.35,
+        "total_cm_lakh": 12.99
+      },
+      {
+        "month_ist": "2026-08",
+        "orders": 55624,
+        "avg_items": 4.84,
+        "avg_gmv": 428.55,
+        "avg_gross_margin": 102.85,
+        "avg_discount": 15.67,
+        "avg_delivery_fee": 2.47,
+        "avg_net_revenue": 415.36,
+        "avg_rider_payout": 47.48,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 6.14,
+        "avg_refund": 6.85,
+        "avg_cm": 23.19,
+        "pct_orders_negative_cm": 24.22,
+        "total_cm_lakh": 12.9
+      },
+      {
+        "month_ist": "2026-09",
+        "orders": 58386,
+        "avg_items": 4.86,
+        "avg_gmv": 430.54,
+        "avg_gross_margin": 103.33,
+        "avg_discount": 15.69,
+        "avg_delivery_fee": 2.43,
+        "avg_net_revenue": 417.28,
+        "avg_rider_payout": 47.8,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 6.2,
+        "avg_refund": 11.95,
+        "avg_cm": 18.13,
+        "pct_orders_negative_cm": 25.08,
+        "total_cm_lakh": 10.59
+      },
+      {
+        "month_ist": "2026-10",
+        "orders": 82858,
+        "avg_items": 4.42,
+        "avg_gmv": 391.8,
+        "avg_gross_margin": 94.03,
+        "avg_discount": 98.64,
+        "avg_delivery_fee": 1.82,
+        "avg_net_revenue": 294.98,
+        "avg_rider_payout": 49.3,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 4.39,
+        "avg_refund": 11.72,
+        "avg_cm": -74.19,
+        "pct_orders_negative_cm": 75.4,
+        "total_cm_lakh": -61.47
+      },
+      {
+        "month_ist": "2026-11",
+        "orders": 89033,
+        "avg_items": 4.47,
+        "avg_gmv": 396.1,
+        "avg_gross_margin": 95.06,
+        "avg_discount": 96.91,
+        "avg_delivery_fee": 1.94,
+        "avg_net_revenue": 301.12,
+        "avg_rider_payout": 49.24,
+        "avg_packaging": 6.0,
+        "avg_pg_fee": 4.48,
+        "avg_refund": 10.29,
+        "avg_cm": -69.92,
+        "pct_orders_negative_cm": 74.48,
+        "total_cm_lakh": -62.25
+      }
+    ]
+  }
+}

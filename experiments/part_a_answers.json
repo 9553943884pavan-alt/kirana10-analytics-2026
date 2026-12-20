@@ -1,0 +1,198 @@
+{
+  "A1": {
+    "clean_delivered_orders": 473660,
+    "display": "473,660"
+  },
+  "A2": {
+    "october_net_revenue_exact": 24441776.73,
+    "october_net_revenue_rounded": 24441777,
+    "october_delivered_orders": 82858,
+    "display": "\u20b924,441,777"
+  },
+  "A3": {
+    "sep_2026_avg_cm": 18.13,
+    "nov_2026_avg_cm": -69.92,
+    "delta_sep_to_nov": -88.05,
+    "display": "Sep: \u20b918.13 \u00b7 Nov: \u20b9-69.92"
+  },
+  "A4": {
+    "july_cohort_size": 7297,
+    "repeat_30d_pct": 71.5,
+    "repeat_30d_customers": 5217,
+    "display": "7,297 \u00b7 71.50%"
+  },
+  "A5": {
+    "cohort_size": 32732,
+    "late_first_order_customers": 1179,
+    "ontime_first_order_customers": 31553,
+    "late_repeat_30d_pct": 58.52,
+    "ontime_repeat_30d_pct": 71.75,
+    "repeat_penalty_pp": -13.22,
+    "display": "Late: 58.52% \u00b7 On-time: 71.75%"
+  },
+  "A6": {
+    "store_id": "B03",
+    "november_late_share_pct": 68.6,
+    "first_week_above_25pct_monday": "2026-09-07",
+    "first_week_late_share_pct": 55.7,
+    "weekly_late_series": {
+      "2026-03-30": 2.75,
+      "2026-04-06": 2.42,
+      "2026-04-13": 3.63,
+      "2026-04-20": 2.09,
+      "2026-04-27": 3.35,
+      "2026-05-04": 2.99,
+      "2026-05-11": 3.79,
+      "2026-05-18": 2.87,
+      "2026-05-25": 3.73,
+      "2026-06-01": 2.8,
+      "2026-06-08": 4.23,
+      "2026-06-15": 3.34,
+      "2026-06-22": 1.98,
+      "2026-06-29": 3.58,
+      "2026-07-06": 3.23,
+      "2026-07-13": 2.87,
+      "2026-07-20": 3.56,
+      "2026-07-27": 1.95,
+      "2026-08-03": 1.52,
+      "2026-08-10": 3.08,
+      "2026-08-17": 2.74,
+      "2026-08-24": 2.95,
+      "2026-08-31": 2.98,
+      "2026-09-07": 55.7,
+      "2026-09-14": 53.32,
+      "2026-09-21": 54.37,
+      "2026-09-28": 62.87,
+      "2026-10-05": 69.69,
+      "2026-10-12": 71.79,
+      "2026-10-19": 70.71,
+      "2026-10-26": 62.97,
+      "2026-11-02": 69.94,
+      "2026-11-09": 70.21,
+      "2026-11-16": 67.46,
+      "2026-11-23": 66.44,
+      "2026-11-30": 69.52
+    },
+    "display": "B03 \u00b7 2026-09-07"
+  },
+  "A7": {
+    "rider_ids": [
+      "RD1598",
+      "RD6214",
+      "RD8567",
+      "RD9255"
+    ],
+    "customer_accounts": 126,
+    "unique_devices": 9,
+    "total_refunded_inr_exact": 2064098.22,
+    "total_refunded_inr_rounded": 2064098,
+    "refunded_via_ring_riders_only_inr": 1733666.22,
+    "three_method_exact_bijection": true,
+    "display": "RD1598, RD6214, RD8567, RD9255 \u00b7 126 \u00b7 \u20b92,064,098"
+  },
+  "A8": {
+    "conv_49_pct": 10.227,
+    "conv_50_pct": 7.731,
+    "pooled_diff_pp": -2.496,
+    "within_city_weighted_diff_pp": 0.736,
+    "verdict": "better",
+    "city_breakdown": {
+      "Bengaluru": {
+        "conv_49_pct": 11.165,
+        "conv_50_pct": 11.874,
+        "diff_pp": 0.709,
+        "sessions_49": 3749751,
+        "sessions_50": 506914
+      },
+      "Delhi": {
+        "conv_49_pct": 10.083,
+        "conv_50_pct": 10.8,
+        "diff_pp": 0.717,
+        "sessions_49": 2878500,
+        "sessions_50": 390896
+      },
+      "Hyderabad": {
+        "conv_49_pct": 9.611,
+        "conv_50_pct": 10.357,
+        "diff_pp": 0.746,
+        "sessions_49": 2308867,
+        "sessions_50": 311715
+      },
+      "Jaipur": {
+        "conv_49_pct": 4.808,
+        "conv_50_pct": 5.56,
+        "diff_pp": 0.752,
+        "sessions_49": 158723,
+        "sessions_50": 899654
+      },
+      "Lucknow": {
+        "conv_49_pct": 4.337,
+        "conv_50_pct": 5.01,
+        "diff_pp": 0.673,
+        "sessions_49": 158456,
+        "sessions_50": 898143
+      },
+      "Mumbai": {
+        "conv_49_pct": 10.598,
+        "conv_50_pct": 11.336,
+        "diff_pp": 0.738,
+        "sessions_49": 3306635,
+        "sessions_50": 449206
+      },
+      "Pune": {
+        "conv_49_pct": 6.078,
+        "conv_50_pct": 6.852,
+        "diff_pp": 0.774,
+        "sessions_49": 269124,
+        "sessions_50": 1525241
+      }
+    },
+    "display": "v4.9: 10.227% \u00b7 v5.0: 7.731% \u00b7 +0.736 pp \u00b7 better"
+  },
+  "A9": {
+    "fest50_delivered_orders": 96277,
+    "fest50_orders_by_existing_customers": 64802,
+    "pct_by_existing_customers": 67.31,
+    "existing_fest50_customer_count": 20441,
+    "avg_gmv_aug_sep_existing_fest_users": 432.09,
+    "avg_gmv_oct_nov_existing_fest_users": 388.13,
+    "cross_check_all_pre_oct_customers_aug_sep_gmv": 429.57,
+    "cross_check_all_pre_oct_customers_oct_nov_gmv": 386.36,
+    "cross_check_non_fest_existing_aug_sep_gmv": 425.85,
+    "cross_check_non_fest_existing_oct_nov_gmv": 332.17,
+    "display": "67.31% \u00b7 Aug\u2013Sep: \u20b9432.09 \u00b7 Oct\u2013Nov: \u20b9388.13"
+  },
+  "A10": {
+    "cac_by_channel": {
+      "google_ads": 224.82,
+      "meta_ads": 181.06,
+      "referral": 115.74,
+      "influencer": 3711.42
+    },
+    "channel_details": {
+      "google_ads": {
+        "spend_inr": 641183.22,
+        "signups": 2852,
+        "cac_inr": 224.82
+      },
+      "meta_ads": {
+        "spend_inr": 431818.65,
+        "signups": 2385,
+        "cac_inr": 181.06
+      },
+      "referral": {
+        "spend_inr": 229637.61,
+        "signups": 1984,
+        "cac_inr": 115.74
+      },
+      "influencer": {
+        "spend_inr": 961257.68,
+        "signups": 259,
+        "cac_inr": 3711.42
+      }
+    },
+    "cheapest": "referral",
+    "most_expensive": "influencer",
+    "display": "google: \u20b9224.82 \u00b7 meta: \u20b9181.06 \u00b7 referral: \u20b9115.74 \u00b7 influencer: \u20b93711.42 \u00b7 referral \u00b7 influencer"
+  }
+}

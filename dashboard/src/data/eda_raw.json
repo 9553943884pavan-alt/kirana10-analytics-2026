@@ -1,0 +1,1129 @@
+{
+  "table_summaries": {
+    "orders": {
+      "rows": 498666,
+      "cols": 14,
+      "columns": [
+        "order_id",
+        "customer_id",
+        "store_id",
+        "order_ts_utc",
+        "items",
+        "gmv",
+        "discount",
+        "coupon_code",
+        "delivery_fee",
+        "promised_minutes",
+        "delivered_minutes",
+        "rider_id",
+        "payment_method",
+        "status"
+      ],
+      "dtypes": {
+        "order_id": "object",
+        "customer_id": "object",
+        "store_id": "object",
+        "order_ts_utc": "object",
+        "items": "int64",
+        "gmv": "float64",
+        "discount": "float64",
+        "coupon_code": "object",
+        "delivery_fee": "float64",
+        "promised_minutes": "int64",
+        "delivered_minutes": "float64",
+        "rider_id": "object",
+        "payment_method": "object",
+        "status": "object"
+      },
+      "null_counts": {
+        "coupon_code": 298971,
+        "delivered_minutes": 19788,
+        "rider_id": 19788
+      },
+      "exact_duplicate_rows": 2886,
+      "id_column": "order_id",
+      "id_duplicate_rows": 2886
+    },
+    "customers": {
+      "rows": 83091,
+      "cols": 6,
+      "columns": [
+        "customer_id",
+        "signup_ts_utc",
+        "city",
+        "acquisition_channel",
+        "device_id",
+        "pincode"
+      ],
+      "dtypes": {
+        "customer_id": "object",
+        "signup_ts_utc": "object",
+        "city": "object",
+        "acquisition_channel": "object",
+        "device_id": "object",
+        "pincode": "int64"
+      },
+      "null_counts": {},
+      "exact_duplicate_rows": 0,
+      "id_column": "customer_id",
+      "id_duplicate_rows": 0
+    },
+    "refunds": {
+      "rows": 16761,
+      "cols": 5,
+      "columns": [
+        "refund_id",
+        "order_id",
+        "refund_ts_utc",
+        "amount_inr",
+        "reason"
+      ],
+      "dtypes": {
+        "refund_id": "object",
+        "order_id": "object",
+        "refund_ts_utc": "object",
+        "amount_inr": "float64",
+        "reason": "object"
+      },
+      "null_counts": {},
+      "exact_duplicate_rows": 0,
+      "id_column": "refund_id",
+      "id_duplicate_rows": 0
+    },
+    "stores": {
+      "rows": 26,
+      "cols": 5,
+      "columns": [
+        "store_id",
+        "city",
+        "open_date",
+        "area_sqft",
+        "current_pickers"
+      ],
+      "dtypes": {
+        "store_id": "object",
+        "city": "object",
+        "open_date": "object",
+        "area_sqft": "int64",
+        "current_pickers": "int64"
+      },
+      "null_counts": {},
+      "exact_duplicate_rows": 0,
+      "id_column": "store_id",
+      "id_duplicate_rows": 0
+    },
+    "marketing_spend": {
+      "rows": 5761,
+      "cols": 4,
+      "columns": [
+        "date_ist",
+        "city",
+        "channel",
+        "spend_inr"
+      ],
+      "dtypes": {
+        "date_ist": "object",
+        "city": "object",
+        "channel": "object",
+        "spend_inr": "float64"
+      },
+      "null_counts": {},
+      "exact_duplicate_rows": 0,
+      "id_column": null,
+      "id_duplicate_rows": null
+    },
+    "app_sessions": {
+      "rows": 2169,
+      "cols": 5,
+      "columns": [
+        "date_ist",
+        "city",
+        "app_version",
+        "sessions",
+        "orders_placed"
+      ],
+      "dtypes": {
+        "date_ist": "object",
+        "city": "object",
+        "app_version": "float64",
+        "sessions": "int64",
+        "orders_placed": "int64"
+      },
+      "null_counts": {},
+      "exact_duplicate_rows": 0,
+      "id_column": null,
+      "id_duplicate_rows": null
+    }
+  },
+  "orders_anomalies": {
+    "total_raw_rows": 498666,
+    "unique_order_ids": 495780,
+    "exact_duplicate_rows": 2886,
+    "duplicate_order_id_rows": 2886,
+    "conflicting_duplicate_order_ids": 0,
+    "qa_rows": 2550,
+    "s000_rows": 1787,
+    "qa_and_s000_overlap_rows": 1787,
+    "qa_or_s000_rows": 2550,
+    "status_counts_raw": {
+      "delivered": 478878,
+      "cancelled": 19788
+    },
+    "payment_method_counts_raw": {
+      "UPI": 340655,
+      "COD": 88747,
+      "card": 69264
+    },
+    "promised_minutes_counts_raw": {
+      "10": 422577,
+      "15": 76089
+    },
+    "coupon_counts_raw": {
+      "nan": 298971,
+      "FEST50": 100910,
+      "WELCOME100": 66943,
+      "SAVE30": 30570,
+      "TESTFREE": 1272
+    },
+    "utc_min_ts": "2026-03-31 18:38:19+00:00",
+    "utc_max_ts": "2026-11-30 18:29:52+00:00",
+    "ist_min_ts": "2026-04-01 00:08:19+05:30",
+    "ist_max_ts": "2026-11-30 23:59:52+05:30",
+    "monthly_rows_utc": {
+      "2026-03": 29,
+      "2026-04": 47917,
+      "2026-05": 48014,
+      "2026-06": 48532,
+      "2026-07": 53201,
+      "2026-08": 58691,
+      "2026-09": 61517,
+      "2026-10": 87492,
+      "2026-11": 93273
+    },
+    "monthly_rows_ist": {
+      "2026-04": 47886,
+      "2026-05": 47988,
+      "2026-06": 48543,
+      "2026-07": 53192,
+      "2026-08": 58681,
+      "2026-09": 61528,
+      "2026-10": 87434,
+      "2026-11": 93414
+    },
+    "negative_or_zero_checks": {
+      "gmv_le_0": 0,
+      "discount_lt_0": 0,
+      "discount_gt_gmv": 0,
+      "delivery_fee_lt_0": 0,
+      "items_le_0": 0,
+      "delivered_minutes_le_0": 0,
+      "delivered_missing_minutes": 0,
+      "cancelled_with_minutes": 0
+    }
+  },
+  "pos_migration_audit": {
+    "gmv_quantiles_dedup": {
+      "0.0": 53.43,
+      "0.01": 151.52,
+      "0.25": 308.4,
+      "0.5": 372.88,
+      "0.75": 521.5925,
+      "0.9": 736.63,
+      "0.95": 1072.913999999999,
+      "0.99": 45087.050000000105,
+      "1.0": 180854.0
+    },
+    "normal_gmv_summary": {
+      "rows": 474468,
+      "median_gmv": 365.28,
+      "max_gmv": 9980.0,
+      "median_discount_nonzero": 100.0,
+      "median_delivery_fee_nonzero": 15.0
+    },
+    "high_gmv_summary": {
+      "rows": 21312,
+      "min_gmv": 10177.0,
+      "median_gmv": 34585.0,
+      "ratio_median_gmv_high_to_normal": 94.68079281646956,
+      "ratio_median_discount_high_to_normal": 150.0,
+      "ratio_median_delivery_fee_high_to_normal": 100.0
+    },
+    "refund_to_gmv_ratio_normal_median": 0.3103448275862069,
+    "refund_to_gmv_ratio_high_median": 0.0024505282059115014,
+    "affected_stores": [
+      {
+        "store_id": "P03",
+        "high_gmv_rows": 7126,
+        "total_store_rows": 16218,
+        "first_high_ist": "2026-09-15 00:19:23+05:30",
+        "last_high_ist": "2026-11-30 23:51:51+05:30",
+        "first_high_utc": "2026-09-14T18:49:23Z",
+        "low_gmv_rows_on_or_after_first_high": 4,
+        "median_gmv_high": 34627.5,
+        "min_gmv_high": 10644.0,
+        "max_gmv_high": 180854.0,
+        "median_discount_nonzero_high": 15000.0,
+        "median_delivery_fee_nonzero_high": 1500.0
+      },
+      {
+        "store_id": "P01",
+        "high_gmv_rows": 6847,
+        "total_store_rows": 16523,
+        "first_high_ist": "2026-09-15 00:22:20+05:30",
+        "last_high_ist": "2026-11-30 23:50:53+05:30",
+        "first_high_utc": "2026-09-14T18:52:20Z",
+        "low_gmv_rows_on_or_after_first_high": 2,
+        "median_gmv_high": 34568.0,
+        "min_gmv_high": 10749.0,
+        "max_gmv_high": 165547.0,
+        "median_discount_nonzero_high": 15000.0,
+        "median_delivery_fee_nonzero_high": 1500.0
+      },
+      {
+        "store_id": "P02",
+        "high_gmv_rows": 7339,
+        "total_store_rows": 16989,
+        "first_high_ist": "2026-09-15 01:31:28+05:30",
+        "last_high_ist": "2026-11-30 23:26:19+05:30",
+        "first_high_utc": "2026-09-14T20:01:28Z",
+        "low_gmv_rows_on_or_after_first_high": 3,
+        "median_gmv_high": 34556.0,
+        "min_gmv_high": 10177.0,
+        "max_gmv_high": 169289.0,
+        "median_discount_nonzero_high": 15000.0,
+        "median_delivery_fee_nonzero_high": 1500.0
+      }
+    ]
+  },
+  "dashboard_reconciliation": {
+    "ceo_benchmark_crore": {
+      "2026-04": 2.04,
+      "2026-11": 3.7
+    },
+    "raw_all_orders_utc_crore": {
+      "2026-03": 0.0013,
+      "2026-04": 2.0414,
+      "2026-05": 2.0444,
+      "2026-06": 2.0571,
+      "2026-07": 2.2668,
+      "2026-08": 2.5152,
+      "2026-09": 16.883,
+      "2026-10": 36.2143,
+      "2026-11": 39.8899
+    },
+    "raw_all_orders_ist_crore": {
+      "2026-04": 2.0401,
+      "2026-05": 2.0434,
+      "2026-06": 2.0577,
+      "2026-07": 2.2662,
+      "2026-08": 2.5149,
+      "2026-09": 16.8559,
+      "2026-10": 36.193,
+      "2026-11": 39.9422
+    },
+    "raw_delivered_utc_crore": {
+      "2026-03": 0.0012,
+      "2026-04": 1.9611,
+      "2026-05": 1.9638,
+      "2026-06": 1.9745,
+      "2026-07": 2.1785,
+      "2026-08": 2.4161,
+      "2026-09": 16.3037,
+      "2026-10": 34.8337,
+      "2026-11": 38.3173
+    },
+    "raw_delivered_ist_crore": {
+      "2026-04": 1.96,
+      "2026-05": 1.9626,
+      "2026-06": 1.9751,
+      "2026-07": 2.1779,
+      "2026-08": 2.4159,
+      "2026-09": 16.2795,
+      "2026-10": 34.8095,
+      "2026-11": 38.3695
+    },
+    "dedup_delivered_ist_crore": {
+      "2026-04": 1.9473,
+      "2026-05": 1.9524,
+      "2026-06": 1.9636,
+      "2026-07": 2.1658,
+      "2026-08": 2.4,
+      "2026-09": 16.1788,
+      "2026-10": 34.6411,
+      "2026-11": 38.1751
+    },
+    "provisional_clean_delivered_ist_crore": {
+      "2026-04": 1.9417,
+      "2026-05": 1.9425,
+      "2026-06": 1.9519,
+      "2026-07": 2.1531,
+      "2026-08": 2.3838,
+      "2026-09": 2.5166,
+      "2026-10": 3.2483,
+      "2026-11": 3.5292
+    }
+  },
+  "refunds_audit": {
+    "raw_refund_rows": 16761,
+    "exact_duplicate_refund_rows": 0,
+    "unique_refund_ids": 16761,
+    "unique_refunded_order_ids": 16761,
+    "orders_with_multiple_refund_rows": 0,
+    "refunds_missing_clean_order": 66,
+    "refunds_on_cancelled_orders": 0,
+    "refund_amount_gt_order_gmv": 0,
+    "reason_counts": {
+      "item_missing": 7148,
+      "damaged": 3664,
+      "wrong_item": 2713,
+      "expired": 1637,
+      "late_delivery": 1599
+    },
+    "city_refund_summary": {
+      "Bengaluru": {
+        "delivered_orders": 110722,
+        "refunded_orders": 3338,
+        "refund_order_rate": 0.03015,
+        "total_refund_inr": 371346.83
+      },
+      "Delhi": {
+        "delivered_orders": 85586,
+        "refunded_orders": 2484,
+        "refund_order_rate": 0.02902,
+        "total_refund_inr": 276176.25
+      },
+      "Hyderabad": {
+        "delivered_orders": 74665,
+        "refunded_orders": 5194,
+        "refund_order_rate": 0.06956,
+        "total_refund_inr": 2289278.47
+      },
+      "Jaipur": {
+        "delivered_orders": 28726,
+        "refunded_orders": 816,
+        "refund_order_rate": 0.02841,
+        "total_refund_inr": 87886.97
+      },
+      "Lucknow": {
+        "delivered_orders": 27241,
+        "refunded_orders": 761,
+        "refund_order_rate": 0.02794,
+        "total_refund_inr": 85037.44
+      },
+      "Mumbai": {
+        "delivered_orders": 98949,
+        "refunded_orders": 2760,
+        "refund_order_rate": 0.02789,
+        "total_refund_inr": 307923.49
+      },
+      "Pune": {
+        "delivered_orders": 47771,
+        "refunded_orders": 1342,
+        "refund_order_rate": 0.02809,
+        "total_refund_inr": 147123.24
+      }
+    },
+    "top_refund_rate_riders": [
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD1598",
+        "delivered_orders": 2537,
+        "refund_rows": 748,
+        "refunded_orders": 748,
+        "unique_customers_refunded": 158,
+        "refund_inr": 474561.46,
+        "refund_rate": 0.2948364209696492
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD8567",
+        "delivered_orders": 2495,
+        "refund_rows": 703,
+        "refunded_orders": 703,
+        "unique_customers_refunded": 163,
+        "refund_inr": 446640.9,
+        "refund_rate": 0.28176352705410823
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD9255",
+        "delivered_orders": 2459,
+        "refund_rows": 685,
+        "refunded_orders": 685,
+        "unique_customers_refunded": 172,
+        "refund_inr": 423358.91,
+        "refund_rate": 0.2785685237901586
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD6214",
+        "delivered_orders": 2422,
+        "refund_rows": 665,
+        "refunded_orders": 665,
+        "unique_customers_refunded": 176,
+        "refund_inr": 408492.64,
+        "refund_rate": 0.2745664739884393
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD1927",
+        "delivered_orders": 1582,
+        "refund_rows": 81,
+        "refunded_orders": 81,
+        "unique_customers_refunded": 79,
+        "refund_inr": 18590.14,
+        "refund_rate": 0.05120101137800253
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD7683",
+        "delivered_orders": 1627,
+        "refund_rows": 83,
+        "refunded_orders": 83,
+        "unique_customers_refunded": 79,
+        "refund_inr": 27453.28,
+        "refund_rate": 0.051014136447449294
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD5075",
+        "delivered_orders": 1566,
+        "refund_rows": 79,
+        "refunded_orders": 79,
+        "unique_customers_refunded": 77,
+        "refund_inr": 19885.79,
+        "refund_rate": 0.05044699872286079
+      },
+      {
+        "city": "Pune",
+        "rider_id": "RD6070",
+        "delivered_orders": 1094,
+        "refund_rows": 53,
+        "refunded_orders": 53,
+        "unique_customers_refunded": 53,
+        "refund_inr": 5879.93,
+        "refund_rate": 0.048446069469835464
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD5682",
+        "delivered_orders": 1625,
+        "refund_rows": 78,
+        "refunded_orders": 78,
+        "unique_customers_refunded": 75,
+        "refund_inr": 16383.61,
+        "refund_rate": 0.048
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD2230",
+        "delivered_orders": 1573,
+        "refund_rows": 73,
+        "refunded_orders": 73,
+        "unique_customers_refunded": 72,
+        "refund_inr": 19769.64,
+        "refund_rate": 0.046408137317228225
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD8683",
+        "delivered_orders": 1595,
+        "refund_rows": 74,
+        "refunded_orders": 74,
+        "unique_customers_refunded": 67,
+        "refund_inr": 23560.3,
+        "refund_rate": 0.04639498432601881
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD5958",
+        "delivered_orders": 1623,
+        "refund_rows": 74,
+        "refunded_orders": 74,
+        "unique_customers_refunded": 71,
+        "refund_inr": 19430.13,
+        "refund_rate": 0.04559457794208256
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD6789",
+        "delivered_orders": 1567,
+        "refund_rows": 71,
+        "refunded_orders": 71,
+        "unique_customers_refunded": 67,
+        "refund_inr": 24821.99,
+        "refund_rate": 0.04530950861518826
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD9388",
+        "delivered_orders": 1651,
+        "refund_rows": 73,
+        "refunded_orders": 73,
+        "unique_customers_refunded": 73,
+        "refund_inr": 16236.79,
+        "refund_rate": 0.044215626892792244
+      },
+      {
+        "city": "Hyderabad",
+        "rider_id": "RD8845",
+        "delivered_orders": 1567,
+        "refund_rows": 69,
+        "refunded_orders": 69,
+        "unique_customers_refunded": 69,
+        "refund_inr": 18142.41,
+        "refund_rate": 0.04403318442884493
+      }
+    ]
+  },
+  "customers_and_devices_audit": {
+    "total_customers_raw": 83091,
+    "qa_customers": 240,
+    "non_qa_customers": 82851,
+    "unique_devices_non_qa": 82412,
+    "devices_with_ge_threshold_accounts": {
+      "threshold": 3,
+      "device_count": 47,
+      "accounts_covered": 245,
+      "max_accounts_per_device": 22
+    },
+    "signup_min_ist": "2026-01-01 00:08:44+05:30",
+    "signup_max_ist": "2026-11-30 23:54:33+05:30",
+    "channel_device_summary": [
+      {
+        "acquisition_channel": "google_ads",
+        "accounts": 19334,
+        "unique_devices": 19307,
+        "accounts_on_shared_devices": 28,
+        "accounts_per_device": 1.0014
+      },
+      {
+        "acquisition_channel": "influencer",
+        "accounts": 728,
+        "unique_devices": 728,
+        "accounts_on_shared_devices": 0,
+        "accounts_per_device": 1.0
+      },
+      {
+        "acquisition_channel": "meta_ads",
+        "accounts": 16035,
+        "unique_devices": 16006,
+        "accounts_on_shared_devices": 37,
+        "accounts_per_device": 1.0018
+      },
+      {
+        "acquisition_channel": "organic",
+        "accounts": 33542,
+        "unique_devices": 33437,
+        "accounts_on_shared_devices": 101,
+        "accounts_per_device": 1.0031
+      },
+      {
+        "acquisition_channel": "referral",
+        "accounts": 13212,
+        "unique_devices": 13152,
+        "accounts_on_shared_devices": 79,
+        "accounts_per_device": 1.0046
+      }
+    ],
+    "city_counts_non_qa": {
+      "Bengaluru": 19970,
+      "Mumbai": 17442,
+      "Delhi": 14892,
+      "Hyderabad": 12420,
+      "Pune": 8279,
+      "Jaipur": 5041,
+      "Lucknow": 4807
+    }
+  },
+  "stores_audit": {
+    "stores_table": [
+      {
+        "store_id": "B01",
+        "city": "Bengaluru",
+        "open_date": "2025-08-04",
+        "area_sqft": 4000,
+        "current_pickers": 13
+      },
+      {
+        "store_id": "B02",
+        "city": "Bengaluru",
+        "open_date": "2025-11-17",
+        "area_sqft": 3600,
+        "current_pickers": 11
+      },
+      {
+        "store_id": "B03",
+        "city": "Bengaluru",
+        "open_date": "2025-06-27",
+        "area_sqft": 2800,
+        "current_pickers": 7
+      },
+      {
+        "store_id": "B04",
+        "city": "Bengaluru",
+        "open_date": "2025-04-18",
+        "area_sqft": 3600,
+        "current_pickers": 9
+      },
+      {
+        "store_id": "B05",
+        "city": "Bengaluru",
+        "open_date": "2026-08-01",
+        "area_sqft": 4500,
+        "current_pickers": 10
+      },
+      {
+        "store_id": "M01",
+        "city": "Mumbai",
+        "open_date": "2025-11-19",
+        "area_sqft": 4000,
+        "current_pickers": 16
+      },
+      {
+        "store_id": "M02",
+        "city": "Mumbai",
+        "open_date": "2025-05-15",
+        "area_sqft": 3600,
+        "current_pickers": 13
+      },
+      {
+        "store_id": "M03",
+        "city": "Mumbai",
+        "open_date": "2025-04-17",
+        "area_sqft": 2800,
+        "current_pickers": 12
+      },
+      {
+        "store_id": "M04",
+        "city": "Mumbai",
+        "open_date": "2025-07-23",
+        "area_sqft": 4000,
+        "current_pickers": 15
+      },
+      {
+        "store_id": "M05",
+        "city": "Mumbai",
+        "open_date": "2026-07-15",
+        "area_sqft": 4000,
+        "current_pickers": 14
+      },
+      {
+        "store_id": "D01",
+        "city": "Delhi",
+        "open_date": "2025-04-26",
+        "area_sqft": 4000,
+        "current_pickers": 12
+      },
+      {
+        "store_id": "D02",
+        "city": "Delhi",
+        "open_date": "2025-11-08",
+        "area_sqft": 3200,
+        "current_pickers": 11
+      },
+      {
+        "store_id": "D03",
+        "city": "Delhi",
+        "open_date": "2025-08-03",
+        "area_sqft": 4000,
+        "current_pickers": 16
+      },
+      {
+        "store_id": "D04",
+        "city": "Delhi",
+        "open_date": "2025-10-04",
+        "area_sqft": 4000,
+        "current_pickers": 10
+      },
+      {
+        "store_id": "H01",
+        "city": "Hyderabad",
+        "open_date": "2025-05-22",
+        "area_sqft": 3600,
+        "current_pickers": 13
+      },
+      {
+        "store_id": "H02",
+        "city": "Hyderabad",
+        "open_date": "2025-03-09",
+        "area_sqft": 2800,
+        "current_pickers": 16
+      },
+      {
+        "store_id": "H03",
+        "city": "Hyderabad",
+        "open_date": "2025-07-15",
+        "area_sqft": 2800,
+        "current_pickers": 15
+      },
+      {
+        "store_id": "H04",
+        "city": "Hyderabad",
+        "open_date": "2026-09-01",
+        "area_sqft": 2800,
+        "current_pickers": 15
+      },
+      {
+        "store_id": "P01",
+        "city": "Pune",
+        "open_date": "2025-11-11",
+        "area_sqft": 3600,
+        "current_pickers": 11
+      },
+      {
+        "store_id": "P02",
+        "city": "Pune",
+        "open_date": "2025-10-10",
+        "area_sqft": 3600,
+        "current_pickers": 12
+      },
+      {
+        "store_id": "P03",
+        "city": "Pune",
+        "open_date": "2025-07-03",
+        "area_sqft": 4500,
+        "current_pickers": 16
+      },
+      {
+        "store_id": "L01",
+        "city": "Lucknow",
+        "open_date": "2025-03-21",
+        "area_sqft": 3600,
+        "current_pickers": 11
+      },
+      {
+        "store_id": "L02",
+        "city": "Lucknow",
+        "open_date": "2026-06-10",
+        "area_sqft": 4000,
+        "current_pickers": 14
+      },
+      {
+        "store_id": "J01",
+        "city": "Jaipur",
+        "open_date": "2025-11-04",
+        "area_sqft": 3200,
+        "current_pickers": 15
+      },
+      {
+        "store_id": "J02",
+        "city": "Jaipur",
+        "open_date": "2025-03-14",
+        "area_sqft": 2800,
+        "current_pickers": 12
+      },
+      {
+        "store_id": "S000",
+        "city": "Bengaluru",
+        "open_date": "2025-01-06",
+        "area_sqft": 600,
+        "current_pickers": 2
+      }
+    ],
+    "november_store_performance_top10_late": [
+      {
+        "store_id": "B03",
+        "nov_orders": 3102,
+        "nov_late_share": 0.6860090264345583,
+        "nov_avg_delivered_min": 17.75886524822695,
+        "city": "Bengaluru",
+        "open_date": "2025-06-27",
+        "area_sqft": 2800,
+        "current_pickers": 7,
+        "nov_orders_per_picker": 443.14
+      },
+      {
+        "store_id": "J02",
+        "nov_orders": 2661,
+        "nov_late_share": 0.06726794438181134,
+        "nov_avg_delivered_min": 11.390830514844044,
+        "city": "Jaipur",
+        "open_date": "2025-03-14",
+        "area_sqft": 2800,
+        "current_pickers": 12,
+        "nov_orders_per_picker": 221.75
+      },
+      {
+        "store_id": "H04",
+        "nov_orders": 2104,
+        "nov_late_share": 0.06511406844106464,
+        "nov_avg_delivered_min": 11.318916349809886,
+        "city": "Hyderabad",
+        "open_date": "2026-09-01",
+        "area_sqft": 2800,
+        "current_pickers": 15,
+        "nov_orders_per_picker": 140.27
+      },
+      {
+        "store_id": "M01",
+        "nov_orders": 4044,
+        "nov_late_share": 0.06083086053412463,
+        "nov_avg_delivered_min": 11.36003956478734,
+        "city": "Mumbai",
+        "open_date": "2025-11-19",
+        "area_sqft": 4000,
+        "current_pickers": 16,
+        "nov_orders_per_picker": 252.75
+      },
+      {
+        "store_id": "H03",
+        "nov_orders": 4392,
+        "nov_late_share": 0.060792349726775954,
+        "nov_avg_delivered_min": 11.2566029143898,
+        "city": "Hyderabad",
+        "open_date": "2025-07-15",
+        "area_sqft": 2800,
+        "current_pickers": 15,
+        "nov_orders_per_picker": 292.8
+      },
+      {
+        "store_id": "H01",
+        "nov_orders": 3770,
+        "nov_late_share": 0.06074270557029178,
+        "nov_avg_delivered_min": 11.304509283819629,
+        "city": "Hyderabad",
+        "open_date": "2025-05-22",
+        "area_sqft": 3600,
+        "current_pickers": 13,
+        "nov_orders_per_picker": 290.0
+      },
+      {
+        "store_id": "B02",
+        "nov_orders": 4303,
+        "nov_late_share": 0.06042296072507553,
+        "nov_avg_delivered_min": 11.18777597025331,
+        "city": "Bengaluru",
+        "open_date": "2025-11-17",
+        "area_sqft": 3600,
+        "current_pickers": 11,
+        "nov_orders_per_picker": 391.18
+      },
+      {
+        "store_id": "M03",
+        "nov_orders": 3949,
+        "nov_late_share": 0.06026842238541403,
+        "nov_avg_delivered_min": 11.216004051658647,
+        "city": "Mumbai",
+        "open_date": "2025-04-17",
+        "area_sqft": 2800,
+        "current_pickers": 12,
+        "nov_orders_per_picker": 329.08
+      },
+      {
+        "store_id": "D02",
+        "nov_orders": 4114,
+        "nov_late_share": 0.05906660184735051,
+        "nov_avg_delivered_min": 11.328147788040836,
+        "city": "Delhi",
+        "open_date": "2025-11-08",
+        "area_sqft": 3200,
+        "current_pickers": 11,
+        "nov_orders_per_picker": 374.0
+      },
+      {
+        "store_id": "D04",
+        "nov_orders": 3889,
+        "nov_late_share": 0.05888403188480329,
+        "nov_avg_delivered_min": 11.319876574955002,
+        "city": "Delhi",
+        "open_date": "2025-10-04",
+        "area_sqft": 4000,
+        "current_pickers": 10,
+        "nov_orders_per_picker": 388.9
+      }
+    ]
+  },
+  "app_sessions_audit": {
+    "date_min": "2026-04-01",
+    "date_max": "2026-11-30",
+    "versions_present": [
+      "4.9",
+      "5.0"
+    ],
+    "pooled_sep_nov": [
+      {
+        "app_version": "4.9",
+        "sessions": 12830056,
+        "orders_placed": 1312093,
+        "conversion_rate": 0.102267
+      },
+      {
+        "app_version": "5.0",
+        "sessions": 4981769,
+        "orders_placed": 385139,
+        "conversion_rate": 0.07731
+      }
+    ],
+    "by_city_sep_nov": [
+      {
+        "city": "Bengaluru",
+        "app_version": "4.9",
+        "sessions": 3749751,
+        "orders_placed": 418642,
+        "conversion_rate": 0.111645
+      },
+      {
+        "city": "Bengaluru",
+        "app_version": "5.0",
+        "sessions": 506914,
+        "orders_placed": 60189,
+        "conversion_rate": 0.118736
+      },
+      {
+        "city": "Delhi",
+        "app_version": "4.9",
+        "sessions": 2878500,
+        "orders_placed": 290242,
+        "conversion_rate": 0.100831
+      },
+      {
+        "city": "Delhi",
+        "app_version": "5.0",
+        "sessions": 390896,
+        "orders_placed": 42218,
+        "conversion_rate": 0.108003
+      },
+      {
+        "city": "Hyderabad",
+        "app_version": "4.9",
+        "sessions": 2308867,
+        "orders_placed": 221906,
+        "conversion_rate": 0.09611
+      },
+      {
+        "city": "Hyderabad",
+        "app_version": "5.0",
+        "sessions": 311715,
+        "orders_placed": 32283,
+        "conversion_rate": 0.103566
+      },
+      {
+        "city": "Jaipur",
+        "app_version": "4.9",
+        "sessions": 158723,
+        "orders_placed": 7632,
+        "conversion_rate": 0.048084
+      },
+      {
+        "city": "Jaipur",
+        "app_version": "5.0",
+        "sessions": 899654,
+        "orders_placed": 50025,
+        "conversion_rate": 0.055605
+      },
+      {
+        "city": "Lucknow",
+        "app_version": "4.9",
+        "sessions": 158456,
+        "orders_placed": 6872,
+        "conversion_rate": 0.043369
+      },
+      {
+        "city": "Lucknow",
+        "app_version": "5.0",
+        "sessions": 898143,
+        "orders_placed": 44997,
+        "conversion_rate": 0.0501
+      },
+      {
+        "city": "Mumbai",
+        "app_version": "4.9",
+        "sessions": 3306635,
+        "orders_placed": 350442,
+        "conversion_rate": 0.105981
+      },
+      {
+        "city": "Mumbai",
+        "app_version": "5.0",
+        "sessions": 449206,
+        "orders_placed": 50921,
+        "conversion_rate": 0.113358
+      },
+      {
+        "city": "Pune",
+        "app_version": "4.9",
+        "sessions": 269124,
+        "orders_placed": 16357,
+        "conversion_rate": 0.060779
+      },
+      {
+        "city": "Pune",
+        "app_version": "5.0",
+        "sessions": 1525241,
+        "orders_placed": 104506,
+        "conversion_rate": 0.068518
+      }
+    ]
+  },
+  "marketing_spend_audit": {
+    "date_min": "2026-04-01",
+    "date_max": "2026-11-30",
+    "channels": [
+      "google_ads",
+      "influencer",
+      "meta_ads",
+      "referral"
+    ],
+    "cities": [
+      "Bengaluru",
+      "Delhi",
+      "Hyderabad",
+      "Jaipur",
+      "Lucknow",
+      "Mumbai",
+      "Pune"
+    ],
+    "negative_spend_rows": 0,
+    "monthly_spend_by_channel_inr": {
+      "2026-04": {
+        "google_ads": 281818.91,
+        "influencer": 0.0,
+        "meta_ads": 209290.63,
+        "referral": 110380.95
+      },
+      "2026-05": {
+        "google_ads": 323392.17,
+        "influencer": 0.0,
+        "meta_ads": 226145.57,
+        "referral": 126628.77
+      },
+      "2026-06": {
+        "google_ads": 373175.66,
+        "influencer": 0.0,
+        "meta_ads": 240845.36,
+        "referral": 133704.1
+      },
+      "2026-07": {
+        "google_ads": 427941.42,
+        "influencer": 0.0,
+        "meta_ads": 274053.17,
+        "referral": 156291.27
+      },
+      "2026-08": {
+        "google_ads": 461691.87,
+        "influencer": 0.0,
+        "meta_ads": 304891.32,
+        "referral": 172918.33
+      },
+      "2026-09": {
+        "google_ads": 469190.01,
+        "influencer": 272718.79,
+        "meta_ads": 321820.82,
+        "referral": 167955.16
+      },
+      "2026-10": {
+        "google_ads": 641183.22,
+        "influencer": 961257.68,
+        "meta_ads": 431818.65,
+        "referral": 229637.61
+      },
+      "2026-11": {
+        "google_ads": 650862.34,
+        "influencer": 356680.05,
+        "meta_ads": 424932.79,
+        "referral": 238182.75
+      }
+    }
+  }
+}
